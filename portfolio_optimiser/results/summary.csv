@@ -1,0 +1,15 @@
+,optimal_portfolio
+BTS contracts,927.0
+DU contracts,742.0
+OE contracts,17.0
+OAT contracts,-60.0
+UB contracts,-93.0
+net DV01,94.0
+gross DV01,72274.0
+expected return,1283925.0
+initial margin,999854.2046153445
+return / margin,1.2841122176347108
+filtered historical VaR,795492.9652621741
+correlation break adjustment,184248.7043804364
+stress period VaR,502875.9783357335
+liquidity,20112.534972734065
