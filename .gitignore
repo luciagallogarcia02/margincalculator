@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local tooling
+.DS_Store
+.vscode/
+.idea/
+
+# Generated results and local data
+*/results/*
+!*/results/.gitkeep
